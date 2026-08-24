@@ -57,3 +57,11 @@ export class MynameController {
 ---
 
 
+> ## OUTPUT
+>
+> Note: Headers e Content-Type application/json add korte hobe
+>
+> <img width="902" height="334" alt="image" src="https://github.com/user-attachments/assets/ff4a674c-28a2-4ebf-b0a8-19e2c4ef6d77" />
+>
+> <img width="900" height="434" alt="image" src="https://github.com/user-attachments/assets/a70a43b3-6cd2-422b-8d2f-90dd15c56543" />
+>
