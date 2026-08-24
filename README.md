@@ -12,9 +12,10 @@ nest g pipe [name]
 ```bash
 nest g pipe common/pipes/uppercase
 ```
+> <img width="267" height="65" alt="image" src="https://github.com/user-attachments/assets/3fd72e56-1ca1-431d-bda0-ba6e859adc20" />
+
 ---
 
-> <img width="267" height="65" alt="image" src="https://github.com/user-attachments/assets/3fd72e56-1ca1-431d-bda0-ba6e859adc20" />
 
 ### `uppercase.pipe.ts`
 ```bash
@@ -33,9 +34,9 @@ export class UppercasePipe implements PipeTransform {
 ---
 
 
-### ``
+### Create controller
 ```bash
-
+nest g controller myname
 ```
 ---
 
